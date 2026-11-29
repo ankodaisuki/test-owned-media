@@ -104,7 +104,7 @@ jobs:
         run: ruff check .
 
       - name: 型チェックを実行する
-        run: mypy main.py test_main.py
+        run: mypy .
 
       - name: 書式をチェックする
         run: ruff format --check .
