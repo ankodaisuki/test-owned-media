@@ -14,4 +14,4 @@ def test_health() -> None:
 def test_get_items() -> None:
     response = client.get("/api/items")
     assert response.status_code == 200
-    assert len(response.json()["items"]) == 5
+    assert len(response.json()["items"]) == 6
